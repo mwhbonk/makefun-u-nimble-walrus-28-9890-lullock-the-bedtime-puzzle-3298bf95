@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b1026; }
+  #stage { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: grab; }
+  #stage.dragging { cursor: grabbing; }
+  .hint {
+    position: fixed; left: 0; right: 0; bottom: 18px; text-align: center;
+    font-family: Georgia, 'Times New Roman', serif; font-size: 15px;
+    color: rgba(214, 222, 245, 0.62); letter-spacing: 0.04em;
+    pointer-events: none; user-select: none; text-shadow: 0 1px 8px rgba(0,0,0,0.6);
+  }
+  #soundBtn {
+    position: fixed; top: 16px; right: 18px; z-index: 2;
+    font-family: Georgia, serif; font-size: 14px; letter-spacing: 0.05em;
+    color: rgba(214, 222, 245, 0.75); background: rgba(20, 26, 54, 0.45);
+    border: 1px solid rgba(214, 222, 245, 0.28); border-radius: 999px;
+    padding: 7px 14px; cursor: pointer;
+  }
+  #soundBtn:hover { border-color: rgba(214, 222, 245, 0.6); }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<button id="soundBtn" type="button" aria-label="Toggle sound">sound: off</button>
+<div class="hint" id="hint">drag a ring, slowly — line the fireflies up with the faint thread</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
